@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-data-hub",
+  "description": "AI 数据智库 — 面向开发者与 AI Agent 的 AI 行业公开数据(免费、无需 Key)。",
+  "owner": {
+    "name": "MuXing9527",
+    "url": "https://github.com/MuXing9527/ai-data-hub"
+  },
+  "plugins": [
+    {
+      "name": "ai-data-hub",
+      "description": "Fetch real AI-industry data (models, hardware, compute cost, semiconductor & memory markets, enterprise AI adoption/spend from the Ramp AI Index) via the AI 数据智库 free public REST API. No API key required.",
+      "category": "data",
+      "source": "./plugins/ai-data-hub"
+    }
+  ]
+}

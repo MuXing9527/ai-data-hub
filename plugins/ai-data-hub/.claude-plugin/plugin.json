@@ -1,0 +1,11 @@
+{
+  "name": "ai-data-hub",
+  "description": "Fetch real AI-industry data (models, hardware, compute cost, semiconductor & memory markets, enterprise AI adoption/spend) from the AI 数据智库 free public REST API. No API key. Sources: Epoch AI, Artificial Analysis, WSTS, Ramp, Stanford DAM, SEC, OpenRouter.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AI 数据智库 (AI Data Hub)",
+    "url": "http://106.54.53.147:8080"
+  },
+  "homepage": "http://106.54.53.147:8080/developers",
+  "keywords": ["ai", "data", "datasets", "epoch", "ramp", "benchmarks", "compute", "semiconductor", "api"]
+}

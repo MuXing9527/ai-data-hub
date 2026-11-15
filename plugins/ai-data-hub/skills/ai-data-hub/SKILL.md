@@ -8,7 +8,7 @@ description: Fetch real numeric AI-industry datasets from the AI 数据智库 (A
 A free, versioned, read-only REST API aggregating ~30 curated AI-industry datasets
 from authoritative sources. **No API key. No auth.** Just call it.
 
-- **Base URL:** `http://106.54.53.147:8000` (override with env `AIDATA_API_BASE`)
+- **Base URL:** `https://aidata-api.jrglobal.xyz` (override with env `AIDATA_API_BASE`)
 - **Interactive docs (OpenAPI/Swagger):** `<base>/docs` · **Human docs:** `<base(:8080)>/developers`
 
 ## Fastest path — the bundled CLI (zero dependencies, stdlib only)
@@ -34,9 +34,9 @@ python skills/ai-data-hub/scripts/aidata.py get wsts-billings --csv > wsts.csv
 | `GET /v1/datasets/{id}/data` | the rows; params: `limit`, `offset`, `format=json\|csv` |
 
 ```bash
-curl http://106.54.53.147:8000/v1/datasets
-curl "http://106.54.53.147:8000/v1/datasets/aa-models/data?limit=50"
-curl "http://106.54.53.147:8000/v1/datasets/ramp-model-breakdown/data?format=csv"
+curl https://aidata-api.jrglobal.xyz/v1/datasets
+curl "https://aidata-api.jrglobal.xyz/v1/datasets/aa-models/data?limit=50"
+curl "https://aidata-api.jrglobal.xyz/v1/datasets/ramp-model-breakdown/data?format=csv"
 ```
 
 JSON data responses are enveloped:

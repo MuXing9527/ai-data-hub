@@ -3,8 +3,8 @@
 让任意 **Claude Code / AI Agent / 人** 直接、免费获取本站聚合的 ~30 个 AI 行业数据集
 (前沿模型、硬件、芯片、算力成本、内存/半导体行情、企业 AI 采用与支出等)。
 
-- 底层是一套公开只读 REST API:`http://106.54.53.147:8000/v1`(**无需 API Key**)。
-- 交互式文档:`http://106.54.53.147:8000/docs` · 网页文档:`http://106.54.53.147:8080/developers`
+- 底层是一套公开只读 REST API:`https://aidata-api.jrglobal.xyz/v1`(**无需 API Key**)。
+- 交互式文档:`https://aidata-api.jrglobal.xyz/docs` · 网页文档:`https://aidata.jrglobal.xyz/developers`
 
 ---
 
@@ -34,8 +34,8 @@ Agent 会自动用上本 skill(也可显式 `/ai-data-hub`)。
 任何 Agent / 脚本 / curl 都能直接打:
 
 ```bash
-curl http://106.54.53.147:8000/v1/datasets
-curl "http://106.54.53.147:8000/v1/datasets/ramp-adoption/data?limit=100"
+curl https://aidata-api.jrglobal.xyz/v1/datasets
+curl "https://aidata-api.jrglobal.xyz/v1/datasets/ramp-adoption/data?limit=100"
 ```
 
 ---

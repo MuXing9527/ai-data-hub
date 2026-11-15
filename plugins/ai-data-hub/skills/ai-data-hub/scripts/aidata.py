@@ -33,7 +33,7 @@ for _stream in ("stdout", "stderr"):
     except Exception:
         pass
 
-DEFAULT_BASE = "http://106.54.53.147:8000"
+DEFAULT_BASE = "https://aidata-api.jrglobal.xyz"
 
 
 def _base(args) -> str:

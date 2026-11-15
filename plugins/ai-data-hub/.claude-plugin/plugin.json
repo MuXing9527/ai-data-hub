@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "author": {
     "name": "AI 数据智库 (AI Data Hub)",
-    "url": "http://106.54.53.147:8080"
+    "url": "https://aidata.jrglobal.xyz"
   },
-  "homepage": "http://106.54.53.147:8080/developers",
+  "homepage": "https://aidata.jrglobal.xyz/developers",
   "keywords": ["ai", "data", "datasets", "epoch", "ramp", "benchmarks", "compute", "semiconductor", "api"]
 }
